@@ -4,3 +4,7 @@ functions/node_modules/
 functions/
 CLAUDE.md
 AGENTS.md
+
+# RTDB 규칙 파일은 로컬 전용(2026-12-20)
+database.rules.json
+*.database.rules.json
